@@ -1,0 +1,2 @@
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleAppSetup\bin\Release\SampleAppSetup.msi
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleAppSetup\bin\Release\SampleAppSetup.wixpdb

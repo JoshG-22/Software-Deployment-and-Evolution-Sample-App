@@ -1,0 +1,3 @@
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\MathNet.Numerics.dll
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\Newtonsoft.Json.dll
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\SampleApp.exe

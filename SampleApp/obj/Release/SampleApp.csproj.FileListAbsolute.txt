@@ -1,0 +1,14 @@
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\SampleApp.exe.config
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\SampleApp.exe
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\SampleApp.pdb
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\obj\Release\SampleApp.csproj.AssemblyReference.cache
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\obj\Release\SampleApp.csproj.CoreCompileInputs.cache
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\obj\Release\SampleApp.exe
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\obj\Release\SampleApp.pdb
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\MathNet.Numerics.dll
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\Newtonsoft.Json.dll
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\System.ValueTuple.dll
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\MathNet.Numerics.xml
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\Newtonsoft.Json.xml
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\bin\Release\System.ValueTuple.xml
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleApp\obj\Release\SampleApp.csproj.Up2Date

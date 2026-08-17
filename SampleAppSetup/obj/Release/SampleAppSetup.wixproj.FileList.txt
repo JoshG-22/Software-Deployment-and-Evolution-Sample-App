@@ -1,0 +1,6 @@
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleAppSetup\bin\Release\SampleAppSetup.msi
+C:\Josh\SWE40006SoftwareDeployment\SampleApp\SampleAppSetup\bin\Release\SampleAppSetup.wixpdb
+obj\Release\Product.wixobj
+obj\Release\SampleAppSetup.wixproj.BindContentsFileListnull.txt
+obj\Release\SampleAppSetup.wixproj.BindOutputsFileListnull.txt
+obj\Release\SampleAppSetup.wixproj.BindBuiltOutputsFileListnull.txt
